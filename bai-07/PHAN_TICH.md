@@ -48,6 +48,7 @@ Cần lưu danh sách trả về từ lời gọi đệ quy vào 1 biến, sau �
 Nếu gọi lại hàm balance_after() tại mỗi tầng của history() thì sau khi sửa trường hợp cơ sở của balance_after thì số lời gọi là:
 
 | Tầng history | Số lời gọi balance_after |
+|--------------|--------------------------|
 | 1            |2                         |
 | 2            |3                         |
 | 3            |4                         |
